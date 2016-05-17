@@ -1,4 +1,4 @@
 Welcome to the ProsperAPI wiki!
 
 # ENDPOINT Groups
-[CREST Endpoints](CREST)
+[CREST Endpoints](CREST_endpoints)
